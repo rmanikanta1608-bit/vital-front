@@ -1,0 +1,9 @@
+[build]
+  publish = "."
+
+# Land on the login page by default; app.html itself already checks
+# /api/auth/me (on the Render backend) and bounces back here if not signed in.
+[[redirects]]
+  from = "/"
+  to = "/login.html"
+  status = 200
